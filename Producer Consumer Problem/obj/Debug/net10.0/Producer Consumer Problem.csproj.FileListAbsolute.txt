@@ -1,0 +1,14 @@
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\bin\Debug\net10.0\Producer Consumer Problem.exe
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\bin\Debug\net10.0\Producer Consumer Problem.deps.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\bin\Debug\net10.0\Producer Consumer Problem.runtimeconfig.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\bin\Debug\net10.0\Producer Consumer Problem.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\bin\Debug\net10.0\Producer Consumer Problem.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\obj\Debug\net10.0\Producer Consumer Problem.GeneratedMSBuildEditorConfig.editorconfig
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\obj\Debug\net10.0\Producer Consumer Problem.AssemblyInfoInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\obj\Debug\net10.0\Producer Consumer Problem.AssemblyInfo.cs
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\obj\Debug\net10.0\Producer Consumer Problem.csproj.CoreCompileInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\obj\Debug\net10.0\Producer Consumer Problem.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\obj\Debug\net10.0\refint\Producer Consumer Problem.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\obj\Debug\net10.0\Producer Consumer Problem.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\obj\Debug\net10.0\Producer Consumer Problem.genruntimeconfig.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Producer Consumer Problem\obj\Debug\net10.0\ref\Producer Consumer Problem.dll

@@ -1,0 +1,14 @@
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\bin\Debug\net10.0\Input Output Process.exe
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\bin\Debug\net10.0\Input Output Process.deps.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\bin\Debug\net10.0\Input Output Process.runtimeconfig.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\bin\Debug\net10.0\Input Output Process.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\bin\Debug\net10.0\Input Output Process.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\obj\Debug\net10.0\Input Output Process.GeneratedMSBuildEditorConfig.editorconfig
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\obj\Debug\net10.0\Input Output Process.AssemblyInfoInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\obj\Debug\net10.0\Input Output Process.AssemblyInfo.cs
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\obj\Debug\net10.0\Input Output Process.csproj.CoreCompileInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\obj\Debug\net10.0\Input Output Process.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\obj\Debug\net10.0\refint\Input Output Process.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\obj\Debug\net10.0\Input Output Process.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\obj\Debug\net10.0\Input Output Process.genruntimeconfig.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Input Output Process\obj\Debug\net10.0\ref\Input Output Process.dll

@@ -1,0 +1,14 @@
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\obj\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.GeneratedMSBuildEditorConfig.editorconfig
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\obj\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.AssemblyInfoInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\obj\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.AssemblyInfo.cs
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\obj\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.csproj.CoreCompileInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\bin\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.exe
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\bin\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.deps.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\bin\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.runtimeconfig.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\bin\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\bin\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\obj\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\obj\Debug\net10.0\refint\Tightly Coupled Systems & Loosely Coupled.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\obj\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\obj\Debug\net10.0\Tightly Coupled Systems & Loosely Coupled.genruntimeconfig.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Tightly Coupled Systems & Loosely Coupled\obj\Debug\net10.0\ref\Tightly Coupled Systems & Loosely Coupled.dll

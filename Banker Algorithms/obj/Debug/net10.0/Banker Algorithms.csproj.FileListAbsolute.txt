@@ -1,0 +1,14 @@
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\bin\Debug\net10.0\Banker Algorithms.exe
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\bin\Debug\net10.0\Banker Algorithms.deps.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\bin\Debug\net10.0\Banker Algorithms.runtimeconfig.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\bin\Debug\net10.0\Banker Algorithms.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\bin\Debug\net10.0\Banker Algorithms.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\obj\Debug\net10.0\Banker Algorithms.GeneratedMSBuildEditorConfig.editorconfig
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\obj\Debug\net10.0\Banker Algorithms.AssemblyInfoInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\obj\Debug\net10.0\Banker Algorithms.AssemblyInfo.cs
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\obj\Debug\net10.0\Banker Algorithms.csproj.CoreCompileInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\obj\Debug\net10.0\Banker Algorithms.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\obj\Debug\net10.0\refint\Banker Algorithms.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\obj\Debug\net10.0\Banker Algorithms.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\obj\Debug\net10.0\Banker Algorithms.genruntimeconfig.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Banker Algorithms\obj\Debug\net10.0\ref\Banker Algorithms.dll

@@ -1,0 +1,14 @@
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\bin\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.exe
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\bin\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.deps.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\bin\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.runtimeconfig.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\bin\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\bin\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\obj\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.GeneratedMSBuildEditorConfig.editorconfig
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\obj\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.AssemblyInfoInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\obj\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.AssemblyInfo.cs
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\obj\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.csproj.CoreCompileInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\obj\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\obj\Debug\net10.0\refint\THE DINING-PHILOSOPHERS PROBLEM.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\obj\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\obj\Debug\net10.0\THE DINING-PHILOSOPHERS PROBLEM.genruntimeconfig.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\THE DINING-PHILOSOPHERS PROBLEM\obj\Debug\net10.0\ref\THE DINING-PHILOSOPHERS PROBLEM.dll

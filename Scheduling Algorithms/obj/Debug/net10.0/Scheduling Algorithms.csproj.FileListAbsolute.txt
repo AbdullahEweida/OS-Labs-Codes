@@ -1,0 +1,14 @@
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\bin\Debug\net10.0\Scheduling Algorithms.exe
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\bin\Debug\net10.0\Scheduling Algorithms.deps.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\bin\Debug\net10.0\Scheduling Algorithms.runtimeconfig.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\bin\Debug\net10.0\Scheduling Algorithms.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\bin\Debug\net10.0\Scheduling Algorithms.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\obj\Debug\net10.0\Scheduling Algorithms.GeneratedMSBuildEditorConfig.editorconfig
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\obj\Debug\net10.0\Scheduling Algorithms.AssemblyInfoInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\obj\Debug\net10.0\Scheduling Algorithms.AssemblyInfo.cs
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\obj\Debug\net10.0\Scheduling Algorithms.csproj.CoreCompileInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\obj\Debug\net10.0\Scheduling Algorithms.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\obj\Debug\net10.0\refint\Scheduling Algorithms.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\obj\Debug\net10.0\Scheduling Algorithms.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\obj\Debug\net10.0\Scheduling Algorithms.genruntimeconfig.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Scheduling Algorithms\obj\Debug\net10.0\ref\Scheduling Algorithms.dll

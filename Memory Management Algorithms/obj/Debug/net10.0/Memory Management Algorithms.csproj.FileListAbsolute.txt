@@ -1,0 +1,14 @@
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\bin\Debug\net10.0\Memory Management Algorithms.exe
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\bin\Debug\net10.0\Memory Management Algorithms.deps.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\bin\Debug\net10.0\Memory Management Algorithms.runtimeconfig.json
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\bin\Debug\net10.0\Memory Management Algorithms.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\bin\Debug\net10.0\Memory Management Algorithms.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\obj\Debug\net10.0\Memory Management Algorithms.GeneratedMSBuildEditorConfig.editorconfig
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\obj\Debug\net10.0\Memory Management Algorithms.AssemblyInfoInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\obj\Debug\net10.0\Memory Management Algorithms.AssemblyInfo.cs
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\obj\Debug\net10.0\Memory Management Algorithms.csproj.CoreCompileInputs.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\obj\Debug\net10.0\Memory Management Algorithms.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\obj\Debug\net10.0\refint\Memory Management Algorithms.dll
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\obj\Debug\net10.0\Memory Management Algorithms.pdb
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\obj\Debug\net10.0\Memory Management Algorithms.genruntimeconfig.cache
+E:\My subjects\the simester 6\Operating System\OS Labs Codes\Memory Management Algorithms\obj\Debug\net10.0\ref\Memory Management Algorithms.dll
