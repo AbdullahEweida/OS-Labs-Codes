@@ -8,6 +8,6 @@
 };
 List<int> available = new List<int>{3, 3, 2};
 
-Queue<Process> sequence = Banker.SafeSequence(processes, available);
+Queue<Process>? sequence = Banker.SafeSequence(processes, available);
 
 Logger.PrintSequence(sequence);

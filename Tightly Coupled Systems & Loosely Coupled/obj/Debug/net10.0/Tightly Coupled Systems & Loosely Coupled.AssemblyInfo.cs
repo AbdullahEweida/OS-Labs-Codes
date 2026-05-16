@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Tightly Coupled Systems & Loosely Coupled")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+deab89dd7a89eca70c9e676fc9c77a847475e6df")]
 [assembly: System.Reflection.AssemblyProductAttribute("Tightly Coupled Systems & Loosely Coupled")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Tightly Coupled Systems & Loosely Coupled")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

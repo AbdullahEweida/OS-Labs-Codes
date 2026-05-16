@@ -1,6 +1,6 @@
 public class Logger
 {
-    public static void PrintSequence(Queue<Process> sequence)
+    public static void PrintSequence(Queue<Process>? sequence)
     {
         if (sequence == null)
         {

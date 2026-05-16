@@ -1,6 +1,6 @@
 public class Banker
 {
-    public static Queue<Process> SafeSequence(List<Process> processes, List<int> available)
+    public static Queue<Process>? SafeSequence(List<Process> processes, List<int> available)
     {
         Queue<Process> sequence = new Queue<Process>();
         int numProcesses = processes.Count;
